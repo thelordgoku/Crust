@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">CRUST</string>
+    <string name="app_tagline">Your phone. Your commands. Your AI agent.</string>
+    <string name="accessibility_service_label">CRUST Action Automation</string>
+    <string name="accessibility_service_description">Allows CRUST to inspect visible screen controls and execute actions you explicitly request and approve across supported apps. Never collects passwords or bypasses security.</string>
+    <string name="notification_channel_operator">CRUST Active Operator</string>
+    <string name="notification_channel_operator_desc">Shows when CRUST floating controls or voice listening are active, with immediate Pause and Stop actions.</string>
+    <string name="overlay_capsule_desc">CRUST Floating Capsule</string>
+    <string name="overlay_cursor_desc">CRUST Visual Operator Cursor</string>
+</resources>

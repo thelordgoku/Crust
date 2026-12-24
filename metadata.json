@@ -1,0 +1,6 @@
+{
+  "name": "CRUST",
+  "description": "Your phone. Your commands. Your AI agent.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
